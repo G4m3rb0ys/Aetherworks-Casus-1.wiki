@@ -1,6 +1,3 @@
-Welcome to the Aetherworks-Casus-1- wiki!
-
-
 Code | Requirement | Prioriteit
 -- | -- | --
 1 | Het bestuurslid voegt een activiteit toe | 1
