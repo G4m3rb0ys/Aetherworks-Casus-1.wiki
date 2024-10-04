@@ -1,9 +1,6 @@
 Welcome to the Aetherworks-Casus-1- wiki!
 
 
-<html>
-<body>
-<!--StartFragment-->
 Code | Requirement | Prioriteit
 -- | -- | --
 1 | Het bestuurslid voegt een activiteit toe | 1
@@ -29,7 +26,3 @@ Code | Requirement | Prioriteit
 21 | Het bestuurslid verwijderd een product uit de winkel | 6
 22 | Het bestuurslid past een product aan | 6
 23 | De gast voert zijn gegevens in voor contact op te nemen | 6
-
-<!--EndFragment-->
-</body>
-</html>
